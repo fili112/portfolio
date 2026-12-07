@@ -24,7 +24,7 @@ const About = ({ onOpenResume }) => {
 
   const infoItems = [
     { label: 'Location', value: 'Mekelle, Tigray, Ethiopia', icon: <FaMapMarkerAlt /> },
-    { label: 'Education', value: 'BSc Software Engineering (4th Year)', icon: <FaGraduationCap /> },
+    { label: 'Education', value: 'BSc Software Engineering (5th Year)', icon: <FaGraduationCap /> },
     { label: 'University', value: 'Adigrat University', icon: '🏛️' },
     { label: 'Languages', value: 'Tigrinya, Amharic, English', icon: <FaLanguage /> },
     { label: 'Experience', value: '4+ Years Active Coding', icon: <FaCode /> },
@@ -66,7 +66,7 @@ const About = ({ onOpenResume }) => {
             >
               <div className="badge-icon">🎓</div>
               <div>
-                <span className="badge-title">4th Year Student</span>
+                <span className="badge-title">5th Year Student</span>
                 <span className="badge-sub">Adigrat University</span>
               </div>
             </motion.div>
@@ -100,7 +100,7 @@ const About = ({ onOpenResume }) => {
               Software Engineer crafting scalable products from Tigray to the world.
             </h3>
             <p>
-              I am <strong>Filmon Amare</strong>, an ambitious 4th-year Software Engineering student at Adigrat University. Over the past 4 years of intense coding, I have developed a deep fascination for turning conceptual ideas into high-performing, elegant applications.
+              I am <strong>Filmon Amare</strong>, an ambitious 5th-year Software Engineering student at Adigrat University. Over the past 4 years of intense coding, I have developed a deep fascination for turning conceptual ideas into high-performing, elegant applications.
             </p>
             <p>
               From crafting a comprehensive <strong>Real Estate Mobile Platform</strong> in Android (Kotlin & Jetpack Compose) to engineering interactive full-stack web platforms with modern React and Supabase, I love the full spectrum of software engineering.

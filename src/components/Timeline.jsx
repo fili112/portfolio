@@ -12,7 +12,7 @@ const Timeline = () => {
       icon: <FaGraduationCap />,
       tag: 'Academic Milestone',
       description:
-        'Currently in 4th year of study. Mastered core computer science fundamentals including Data Structures & Algorithms, Object-Oriented Software Design, Operating Systems, Database Management Systems, and Software Architecture.',
+        'Currently in 5th year of study. Mastered core computer science fundamentals including Data Structures & Algorithms, Object-Oriented Software Design, Operating Systems, Database Management Systems, and Software Architecture.',
     },
     {
       period: '2023 — 2024',

@@ -61,7 +61,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
                 <span><FaEnvelope /> filmonamare70@gmail.com</span>
                 <span><FaPhone /> +251 968 748 912</span>
                 <span><FaGithub /> github.com/fili112</span>
-                <span><FaLinkedin /> linkedin.com/in/filmon-amare</span>
+                <span><FaLinkedin /> www.linkedin.com/in/filmon-amare</span>
               </div>
             </div>
 
@@ -69,7 +69,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
             <div className="cv-section">
               <h3 className="cv-section-title">Professional Summary</h3>
               <p className="cv-summary-text">
-                Dedicated 4th-Year Software Engineering student at Adigrat University with 4+ years of practical software development experience. Proven capability in building scalable native Android applications utilizing Kotlin, Jetpack Compose, and Firebase, as well as production-ready web applications using React, modern CSS, Node.js, and Supabase. Passionate about solving real-world challenges through clean code and robust engineering.
+                Dedicated 5th-Year Software Engineering student at Adigrat University with 4+ years of practical software development experience. Proven capability in building scalable native Android applications utilizing Kotlin, Jetpack Compose, and Firebase, as well as production-ready web applications using React, modern CSS, Node.js, and Supabase. Passionate about solving real-world challenges through clean code and robust engineering.
               </p>
             </div>
 
@@ -84,7 +84,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
                     <h4 className="cv-item-title">B.Sc. in Software Engineering</h4>
                     <span className="cv-item-institution">Adigrat University — Tigray, Ethiopia</span>
                   </div>
-                  <span className="cv-item-date">2021 – Present (4th Year)</span>
+                  <span className="cv-item-date">2021 – Present (5th Year)</span>
                 </div>
                 <p className="cv-item-desc">
                   Core Coursework: Data Structures & Algorithms, Object-Oriented Programming, Database Management Systems, Software Architecture, Mobile Application Development, Computer Networks, Operating Systems.

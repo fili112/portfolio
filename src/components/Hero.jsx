@@ -19,7 +19,7 @@ const Hero = ({ onOpenResume }) => {
   const stats = [
     { value: '4+', label: 'Years Coding', icon: <FaCode /> },
     { value: '10+', label: 'Tech Stack Skills', icon: <FaLaptopCode /> },
-    { value: 'BSc 4th', label: 'Adigrat University', icon: '🎓' },
+    { value: 'BSc 5th', label: 'Adigrat University', icon: '🎓' },
     { value: 'Mekelle', label: 'Tigray, Ethiopia', icon: <FaMapMarkerAlt /> },
   ]
 
@@ -63,7 +63,7 @@ const Hero = ({ onOpenResume }) => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4, duration: 0.7 }}
         >
-          Hi, I'm <strong className="hero-name">Filmon Amare</strong> — 4th-Year Software Engineering Student at Adigrat University specializing in modern Android (Jetpack Compose & Kotlin) & Full-Stack React development.
+          Hi, I'm <strong className="hero-name">Filmon Amare</strong> — 5th-Year Software Engineering Student at Adigrat University specializing in modern Android (Jetpack Compose & Kotlin) & Full-Stack React development.
         </motion.h2>
 
         {/* Tech Quick-Pills */}
@@ -145,7 +145,7 @@ const Hero = ({ onOpenResume }) => {
                 {JSON.stringify(
                   {
                     engineer: 'Filmon Amare',
-                    status: '4th Year @ Adigrat University',
+                    status: '5th Year @ Adigrat University',
                     focus: ['Native Android (Compose)', 'Full-Stack React', 'Cloud DBs'],
                     location: 'Mekelle, Tigray, Ethiopia',
                     languages: ['Tigrinya', 'Amharic', 'English'],

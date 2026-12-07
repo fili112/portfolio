@@ -175,7 +175,7 @@ const Contact = () => {
                   <span>GitHub</span>
                 </a>
                 <a
-                  href="https://linkedin.com/in/filmon-amare"
+                  href="https://www.linkedin.com/in/filmon-amare"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="social-btn"
